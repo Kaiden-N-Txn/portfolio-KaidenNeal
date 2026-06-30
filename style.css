@@ -1,0 +1,59 @@
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+  list-style-type: none; 
+  padding: 0;          
+  margin: 0;            
+}
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #056d13;
+    padding: 10px 15px;
+}
+
+nav ul li a:hover {
+    background-color: #600404;
+}
+
+nav ul li a.active {
+    background-color: #056d13;
+    color: #850606;
+}
+nav ul li a.active:hover {
+    background-color: #850606;
+    color: #056d13;
+}
+nav ul li a:visited {
+    color: #056d13;
+}
+
+nav ul li a:visited:hover {
+    background-color: #600404;
+    color: #056d13;
+}
+nav ul li a:focus {
+    outline: none;
+    background-color: #600404;
+    color: #056d13;
+}
+nav ul li a:focus:hover {
+    background-color: #850606;
+    color: #056d13;
+}
+
+nav ul {
+  display: flex;           
+  justify-content: center;   
+  list-style: none;        
+  padding: 0;          
+  margin: 0;               
+  gap: 20px;             
+}
+
