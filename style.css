@@ -1,59 +1,77 @@
-nav ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-}
-nav ul li {
-  list-style-type: none; 
-  padding: 0;          
-  margin: 0;            
-}
-nav ul li {
-    display: inline-block;
+body {
+    background-color:#F2D09D;
+    color: #ffffff;
+    margin: 0 auto;
 }
 
-nav ul li a {
+#main-title {
+    text-align: center;
+    font-size: 36px;
+    margin-top: 50px;
+}
+
+nav{
+    height: 3rem;
+    background-color: #A67C52;
+    width: 112rem;
+    border-radius: 5px;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    list-style-type: none;
+    text-align: center;
+}
+
+nav ul li{ 
+    display: inline-block;
+    margin-right: 20px;
+    
+}
+
+nav ul li a{
     text-decoration: none;
-    color: #056d13;
-    padding: 10px 15px;
+    color: #ffffff;
+    font-size: 18px;
+    padding: 5px 10px;
+    border-radius: 5px;
 }
 
 nav ul li a:hover {
-    background-color: #600404;
+        color: #ff9800;
+    }
+
+  h1 {
+    text-align: center;
+    font-size: 36px;
+        margin-top: 50px;
+  }
+
+  img {
+  float: bottom-left;
+  clip-path: circle(40%);
+  shape-outside: circle(65%);
+  width:fit-content
 }
 
-nav ul li a.active {
-    background-color: #056d13;
-    color: #850606;
-}
-nav ul li a.active:hover {
-    background-color: #850606;
-    color: #056d13;
-}
-nav ul li a:visited {
-    color: #056d13;
+#profile-img{
+    position:absolute;
+    top: 80px;
+    left: -5px;
+   display:flex;
+   flex-direction:column;
+
 }
 
-nav ul li a:visited:hover {
-    background-color: #600404;
-    color: #056d13;
-}
-nav ul li a:focus {
-    outline: none;
-    background-color: #600404;
-    color: #056d13;
-}
-nav ul li a:focus:hover {
-    background-color: #850606;
-    color: #056d13;
+#main-container{
+    position:absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%,-50%);
 }
 
-nav ul {
-  display: flex;           
-  justify-content: center;   
-  list-style: none;        
-  padding: 0;          
-  margin: 0;               
-  gap: 20px;             
-}
 
